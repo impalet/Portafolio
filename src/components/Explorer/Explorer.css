@@ -1,0 +1,47 @@
+.explorer {
+  width: 220px;
+  background-color: #252526;
+  color: #ccc;
+  padding: 10px;
+  font-size: 14.5px;
+}
+
+.explorer h4 {
+  margin-bottom: 8px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #858585;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.file:hover {
+  background-color: #37373d;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+.explorer-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  color: #cccccc;
+}
+
+.explorer-item:hover {
+  background-color: #2a2d2e;
+}
+
+.explorer-icon {
+  width: 16px;
+  height: 16px;
+}

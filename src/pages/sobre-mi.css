@@ -1,0 +1,135 @@
+.sobreMi{
+  display:grid;
+  gap:18px;
+  padding:18px;
+  color:rgba(255,255,255,.85);
+
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+  "Liberation Mono","Courier New", monospace;
+}
+
+.sobreMi__card{
+  background:#1b2434;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;
+  padding:18px;
+}
+
+.sobreMi__title{
+  margin:0 0 10px;
+  font-size:15px;
+  font-weight:700;
+}
+
+.green{ color:#6ee7b7; }
+.blue{ color:#60a5fa; }
+.purple{ color:#c084fc; }
+
+.sobreMi ul{
+  margin:0;
+  padding-left:18px;
+}
+
+.sobreMi li{
+  margin-bottom:6px;
+  font-size:13px;
+}
+
+.sobreMi p{
+  font-size:13px;
+  line-height:1.6;
+  margin-bottom:8px;
+}
+
+/* CV */
+
+.sobreMi__cvText{
+  margin-bottom:12px;
+  color:rgba(255,255,255,.7);
+}
+
+.cvBtn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:8px;
+  background:#22c55e;
+  color:#062e14;
+  font-weight:700;
+  text-decoration:none;
+  font-size:13px;
+  border:1px solid rgba(0,0,0,.2);
+  transition:transform .1s ease, filter .15s ease;
+}
+
+.cvBtn:hover{
+  filter:brightness(1.05);
+}
+
+.cvBtn:active{
+  transform:scale(.97);
+}
+
+.cvBtn__icon{
+  width:16px;
+  height:16px;
+}
+
+/* =========================
+   RESPONSIVE (SobreMi)
+========================= */
+
+/* Ancho bonito en PC */
+.sobreMi{
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 900px){
+  .sobreMi{
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .sobreMi__card{
+    padding: 16px;
+  }
+
+  .sobreMi__title{
+    font-size: 14px;
+  }
+
+  .sobreMi p,
+  .sobreMi li{
+    font-size: 12.8px;
+  }
+}
+
+/* Celular */
+@media (max-width: 520px){
+  .sobreMi{
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .sobreMi__card{
+    padding: 14px;
+  }
+
+  .sobreMi__title{
+    font-size: 13.5px;
+  }
+
+  .sobreMi p,
+  .sobreMi li{
+    font-size: 12.5px;
+  }
+
+  .cvBtn{
+    width: 100%;
+    justify-content: center;
+  }
+}

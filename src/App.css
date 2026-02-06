@@ -1,38 +1,108 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app {
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
 }
 
-.App-link {
-  color: #61dafb;
+.body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+  gap:12px;
+  margin-bottom:25px;
+}
+
+.tag{
+  background:#273042;
+  padding:10px;
+  border-radius:6px;
+  text-align:center;
+  color:#6ee7b7;
+  font-size:13px;
+}
+
+.proyecto-card{
+  background:#1c2433;
+  padding:18px;
+  border-radius:10px;
+  margin-bottom:18px;
+}
+
+.tecs{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+/* =========================
+   RESPONSIVE GLOBAL (App)
+========================= */
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* evita franjas raras */
+}
+
+.app{
+  height: 100%;
+  width: 100%;
+}
+
+/* La zona principal siempre ocupa todo */
+.body{
+  height: calc(100vh - 32px - 24px); /* ajusta si tu TitleBar/StatusBar tienen otros altos */
+  width: 100%;
+  overflow: hidden;
+}
+
+/* IMPORTANTE: que el main pueda encogerse y no empuje */
+.main{
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* El editor siempre 100% ancho */
+.editor{
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+/* =========================
+   MÓVIL: ocultar paneles laterales
+========================= */
+@media (max-width: 768px){
+  /* Cambia layout a una sola columna */
+  .body{
+    display: block;
+    height: calc(100vh - 32px - 24px);
   }
-  to {
-    transform: rotate(360deg);
+
+  /* Oculta Sidebar y Explorer para que no aplasten el contenido */
+  .body > :nth-child(1), /* Sidebar */
+  .body > :nth-child(2)  /* Explorer */ {
+    display: none !important;
+  }
+
+  /* Main ocupa todo */
+  .main{
+    width: 100%;
   }
 }
+

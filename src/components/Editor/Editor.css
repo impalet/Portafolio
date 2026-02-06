@@ -1,0 +1,15 @@
+.editor {
+  flex: 1;
+  background-color: #1e1e1e;
+  overflow: hidden;
+}
+
+.editor-content {
+  height: 100%;
+  padding: 24px 32px;
+  overflow-y: auto;
+  color: #d4d4d4;
+  font-family: "Segoe UI", Consolas, monospace;
+  font-size: 15px;
+  line-height: 1.6;
+}

@@ -1,0 +1,11 @@
+.card {
+  background-color: #253141;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  color: #4fc1ff;
+  margin-bottom: 10px;
+}

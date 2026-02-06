@@ -1,0 +1,220 @@
+:root{
+  --bg: #0f111a;
+  --panel: #141827;
+  --panel2:#101525;
+  --card: #1b2033;
+  --border: rgba(255,255,255,.08);
+  --text: rgba(255,255,255,.88);
+  --muted: rgba(255,255,255,.62);
+  --blue: #2f81f7;
+  --blue2:#1f6feb;
+}
+
+.inicio{
+  display: grid;
+  gap: 18px;
+  padding: 18px;
+  color: var(--text);
+}
+
+/* “Editor” de arriba */
+.inicio__editor{
+  background: linear-gradient(180deg, var(--panel) 0%, var(--panel2) 100%);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.inicio__editorInner{
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Avatar circular como en la referencia */
+.inicio__avatarWrap{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.inicio__avatar{
+  width: 92px;
+  height: 92px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 3px solid rgba(79,195,247,.9);
+  box-shadow: 0 0 0 4px rgba(79,195,247,.18);
+}
+
+/* Bloque de código */
+.inicio__code{
+  margin:0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(0,0,0,.25);
+  border: 1px solid var(--border);
+  color: rgba(255,255,255,.78);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow:auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Tarjeta de abajo */
+.inicio__card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.inicio__title{
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.inicio__desc{
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.inicio__buttons{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Botones */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration:none;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  transition: transform .08s ease, background .15s ease, border-color .15s ease;
+}
+
+.btn:active{ transform: scale(.98); }
+
+.btn--ghost{
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+}
+
+.btn--ghost:hover{
+  background: rgba(255,255,255,.09);
+  border-color: rgba(255,255,255,.14);
+}
+
+.btn--primary{
+  background: var(--blue2);
+  color: white;
+  border-color: rgba(47,129,247,.5);
+}
+
+.btn--primary:hover{
+  background: var(--blue);
+}
+
+/* iconitos simples (luego lo cambiamos por SVG) */
+.btn__icon{
+  width: 18px;
+  height: 18px;
+  display:grid;
+  place-items:center;
+  font-weight: 700;
+  opacity: .95;
+}
+
+
+/* =========================
+   RESPONSIVE (Inicio)
+========================= */
+
+/* Contenedor más fluido */
+.inicio{
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 900px){
+  .inicio{
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .inicio__editorInner{
+    grid-template-columns: 100px 1fr;
+    gap: 14px;
+  }
+
+  .inicio__avatar{
+    width: 84px;
+    height: 84px;
+  }
+
+  .inicio__code{
+    font-size: 12.5px;
+  }
+}
+
+/* Celular */
+@media (max-width: 520px){
+  .inicio{
+    padding: 12px;
+    gap: 12px;
+  }
+
+  /* Avatar arriba y código abajo */
+  .inicio__editorInner{
+    grid-template-columns: 1fr;
+    gap: 12px;
+    justify-items: start;
+  }
+
+  .inicio__avatarWrap{
+    justify-content: flex-start;
+  }
+
+  .inicio__avatar{
+    width: 78px;
+    height: 78px;
+  }
+
+  .inicio__code{
+    width: 100%;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .inicio__card{
+    padding: 14px;
+  }
+
+  .inicio__title{
+    font-size: 16px;
+  }
+
+  .inicio__desc{
+    font-size: 12.5px;
+  }
+
+  .inicio__buttons{
+    gap: 8px;
+  }
+
+  .btn{
+    width: 100%;
+    justify-content: center;
+  }
+}
